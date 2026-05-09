@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: poke-revenuecat-mcp
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python src/server.py
+    envVars:
+      - key: REVENUECAT_V1_API_KEY
+        sync: false
+      - key: REVENUECAT_V2_API_KEY
+        sync: false
+      - key: REVENUECAT_PROJECT_ID
+        sync: false
+      - key: POKE_API_KEY
+        sync: false
