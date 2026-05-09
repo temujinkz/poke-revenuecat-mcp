@@ -99,7 +99,7 @@ Quick test prompts:
 
 ## Why I built this
 
-I run [Articulate AI](https://articulateai.com), an iOS coach for speech and communication. I check RevenueCat constantly, and I already use Poke for daily ops. Every glance at the RC dashboard from my phone is a context switch I'd rather not make. This makes RC a Poke conversation instead.
+I run [Articulate AI](https://articulateaiapp.com), an iOS coach for speech and communication. I check RevenueCat constantly, and I already use Poke for daily ops. Every glance at the RC dashboard from my phone is a context switch I'd rather not make. This makes RC a Poke conversation instead.
 
 ## Caveats and roadmap
 
@@ -107,6 +107,3 @@ I run [Articulate AI](https://articulateai.com), an iOS coach for speech and com
 - **Read‑only on purpose.** Granting / revoking entitlements, refunds, and customer mutations are intentionally out of scope. Poke‑driven mutation of billing state is a footgun.
 - **Per‑project.** The server is wired to a single project at a time via `REVENUECAT_PROJECT_ID`. Run separate instances per project if you have more than one.
 
-## License
-
-MIT. See `LICENSE`.
